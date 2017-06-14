@@ -1,6 +1,6 @@
 `my.exe command`
 
-```
+``` c#
 public class ACommand : ConsoleCommand
 {
     public ACommand()
@@ -19,7 +19,7 @@ public class ACommand : ConsoleCommand
 
 `my.exe command arg1 arg2`
 
-```
+``` c#
 public class ACommand : ConsoleCommand
 {
     string _key;
@@ -49,7 +49,7 @@ public class ACommand : ConsoleCommand
 
 `my.exe command --name ManyConsole`
 
-```
+``` c#
 public class ACommand : ConsoleCommand
 {
     string _name = "World;
