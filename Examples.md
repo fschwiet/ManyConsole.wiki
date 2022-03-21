@@ -52,7 +52,7 @@ public class ACommand : ConsoleCommand
 ``` c#
 public class ACommand : ConsoleCommand
 {
-    string _name = "World;
+    string _name = "World";
 
     public ACommand()
     {
